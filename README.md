@@ -12,6 +12,7 @@ Coming soon (hopefully). In the meantime, you can follow the instructions below.
 4. Run `source ./.venv/bin/activate
 5. Run pip install selenium
 6. Run python3 main.py
+
 <br>To run without installing
 1. cd into directory
 2. Run `source ./.venv/bin/activate
